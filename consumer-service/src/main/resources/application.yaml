@@ -1,0 +1,21 @@
+quarkus:
+  http:
+    port: 8086
+  test:
+    continuous-testing: disabled
+  devservices:
+    enabled: false
+kafka:
+  bootstrap:
+    servers: localhost:9093
+mp:
+  messaging:
+    incoming:
+      person:
+        connector: smallrye-kafka
+        topic: person
+        value:
+          deserializer: de.sidion.jfs.workshop.greetingservice.PersonDeserializer
+        auto:
+          offset:
+            reset: earliest

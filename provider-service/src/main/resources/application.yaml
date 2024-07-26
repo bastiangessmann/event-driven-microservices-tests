@@ -1,0 +1,18 @@
+quarkus:
+  http:
+    port: 8085
+  test:
+    continuous-testing: disabled
+  devservices:
+    enabled: false
+kafka:
+  bootstrap:
+    servers: localhost:9093
+mp:
+  messaging:
+    outgoing:
+      person:
+        connector: smallrye-kafka
+        topic: person
+        value:
+          serializer: io.quarkus.kafka.client.serialization.ObjectMapperSerializer
