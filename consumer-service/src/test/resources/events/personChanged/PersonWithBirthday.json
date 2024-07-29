@@ -1,0 +1,17 @@
+{
+  "header": {
+    "contentType": "application/json",
+    "event": "PersonChanged",
+    "kafka_topic": "person",
+    "providerState": "PersonWithBirthday"
+  },
+  "payload": {
+    "id": 1,
+    "surname": "Adam",
+    "forename": "Helena",
+    "email": "helena.adam@sidion.de",
+    "birthday": "1984-08-06",
+    "phone": "+49 1234 56789",
+    "programmingLanguage": "Java"
+  }
+}
