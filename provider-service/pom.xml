@@ -101,6 +101,11 @@
             <version>1.0.0</version>
             <scope>test</scope>
         </dependency>
+        <dependency>
+            <groupId>io.quarkiverse.pact</groupId>
+            <artifactId>quarkus-pact-provider</artifactId>
+            <version>1.5.0</version>
+        </dependency>
     </dependencies>
 
     <build>
@@ -134,9 +139,14 @@
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>${surefire-plugin.version}</version>
                 <configuration>
+                    <useSystemClassLoader>false</useSystemClassLoader>
                     <systemPropertyVariables>
                         <java.util.logging.manager>org.jboss.logmanager.LogManager</java.util.logging.manager>
                         <maven.home>${maven.home}</maven.home>
+                        <pactbroker.host>localhost</pactbroker.host>
+                        <pactbroker.scheme>http</pactbroker.scheme>
+                        <pactbroker.port>9292</pactbroker.port>
+                        <pact.verifier.publishResults>true</pact.verifier.publishResults>
                     </systemPropertyVariables>
                 </configuration>
             </plugin>

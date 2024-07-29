@@ -2,9 +2,7 @@
   "header": {
     "contentType": "application/json",
     "event": "PersonChanged",
-    "service": "provider-service",
-    "kafka_topic": "person",
-    "providerState": "Person"
+    "service": "provider-service"
   },
   "payload": {
     "id": 11,

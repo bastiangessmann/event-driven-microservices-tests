@@ -90,7 +90,7 @@ public class PersonSteps {
     public void eventEntsprichtDemGueltigenFormat(String event, String providerState)
             throws IOException {
         var eventPath = EVENTS_PATH.resolve(event).resolve(providerState + ".json");
-        var mapper = new ObjectMapper();
+        var mapper = getObjectMapper();
         var eventJson = mapper.readTree(eventPath.toFile());
         assertThat(receivedEvent).isPresent();
 
