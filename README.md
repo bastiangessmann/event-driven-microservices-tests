@@ -24,6 +24,7 @@ Swagger-UI: http://localhost:8086/q/dev-ui/io.quarkus.quarkus-smallrye-openapi/s
 ### Tests ausführen und Pacts veröffentlichen
 
 ```shell
+cd consumer-service
 mvn test 
 mvn pact:publish
 ```
@@ -40,5 +41,6 @@ Swagger-UI: http://localhost:8085/q/dev-ui/io.quarkus.quarkus-smallrye-openapi/s
 ### Tests ausführen und Pacts verifizieren
 
 ```shell
+cd provider-service
 mvn test
 ```
