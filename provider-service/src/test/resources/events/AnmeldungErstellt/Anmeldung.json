@@ -1,0 +1,15 @@
+{
+  "header": {
+    "contentType": "application/json",
+    "event": "AnmeldungErstellt",
+    "service": "AnmeldungService"
+  },
+  "payload": {
+    "person": "Basti",
+    "workshop": "TDD BDD",
+    "ort": "Stuttgart",
+    "datum": "2024.07.30",
+    "referent": "Wini",
+    "programmingLanguage": "Chemistry"
+  }
+}

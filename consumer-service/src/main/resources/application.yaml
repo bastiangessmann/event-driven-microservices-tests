@@ -19,3 +19,11 @@ mp:
         auto:
           offset:
             reset: earliest
+      anmeldung:
+        connector: smallrye-kafka
+        topic: person
+        value:
+          deserializer: de.sidion.jfs.workshop.consumerservice.AnmeldungDeserializer
+        auto:
+          offset:
+            reset: earliest
