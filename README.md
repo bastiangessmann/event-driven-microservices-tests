@@ -57,7 +57,10 @@ mvn test
 > Wir denken uns einen Use-Case aus, der in einem Event-driven Microservice-Szenario umgesetzt werden soll.
 
 > **2. Daten / Schema abstimmen und Dokumentieren** \
-> Wir legen fest, welche Daten in welchem Format übertragen werden sollen.
+> Wir legen fest, welche Daten in welchem Format übertragen werden sollen. \
+> Ergebnis:
+> ![Event: AnmeldungErstellt](DiaEventAnmeldungErstellt.png)
+
 
 > **3. Logik implementieren** \
 > Wir implementieren die Logik in den Consumer- und Provider-Service.
