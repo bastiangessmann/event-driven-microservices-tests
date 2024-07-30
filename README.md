@@ -1,5 +1,9 @@
 # Workshop - Event-Driven Microservices Tests
 
+## Vortragsfolien
+
+[sidion_JFS2024_Event-driven Microservices-Tests.pdf](sidion_JFS2024_Event-driven Microservices-Tests.pdf)
+
 ## Technik
 
 ### Docker Compose
