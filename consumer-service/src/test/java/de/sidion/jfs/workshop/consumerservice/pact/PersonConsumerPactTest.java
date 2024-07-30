@@ -18,7 +18,7 @@ import java.util.Map;
 
 @ExtendWith(PactConsumerTestExt.class)
 @PactTestFor(pactVersion = PactSpecVersion.V4, providerType = ProviderType.ASYNCH)
-public class PersonConsumerTest {
+public class PersonConsumerPactTest {
     private static final String PROVIDER_NAME = "provider-service";
     private static final String CONSUMER_NAME = "consumer-service";
 

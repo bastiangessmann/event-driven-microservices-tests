@@ -15,7 +15,7 @@ mp:
         connector: smallrye-kafka
         topic: person
         value:
-          deserializer: de.sidion.jfs.workshop.greetingservice.PersonDeserializer
+          deserializer: de.sidion.jfs.workshop.consumerservice.PersonDeserializer
         auto:
           offset:
             reset: earliest
